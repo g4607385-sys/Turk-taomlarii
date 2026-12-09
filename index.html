@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TURKISH FOOD | Premium Turk Taomlari Restorani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="loader-ornament">
+      <div class="spinner-ring"></div>
+      <i class="fa-solid fa-utensils loader-icon"></i>
+    </div>
+    <p class="loader-text">TURKISH FOOD</p>
+    <span class="loader-sub">Haqiqiy Usmonli va Turk Ta'mi</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-emblem"><i class="fa-solid fa-crescent-moon"></i></span>
+        <div class="logo-text">
+          <span class="brand-main">TURKISH FOOD</span>
+          <span class="brand-sub">ROYAL OTTOMAN CUISINE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Bosh sahifa</a>
+        <a href="#menu" class="nav-link">Taomlar</a>
+        <a href="#about" class="nav-link">Biz haqimizda</a>
+        <a href="#promotions" class="nav-link">Aksiyalar</a>
+        <a href="#contact" class="nav-link">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openFavoritesBtn" title="Sevimli taomlar" aria-label="Sevimlilar">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge badge-gold" id="favCount">0</span>
+        </button>
+
+        <button class="btn-register" id="openRegisterBtn">
+          <i class="fa-regular fa-user"></i>
+          <span id="userNavLabel">Ro‘yxatdan o‘tish</span>
+        </button>
+
+        <button class="btn-cart" id="openCartBtn" aria-label="Savatcha">
+          <span class="cart-emoji">🛒</span>
+          <span class="cart-label">Savatcha</span>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menyuni ochish">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="ottoman-pattern"></div>
+    <div class="container hero-content">
+      <div class="hero-badge reveal">
+        <i class="fa-solid fa-crown"></i> Istanbuldan Toshkentga — Haqiqiy Turk Lazzati
+      </div>
+      <h1 class="hero-title reveal">
+        Shohona <span class="text-gold">Turk Taomlari</span> va Cho‘g‘da Pishgan Kaboblar San’ati
+      </h1>
+      <p class="hero-desc reveal">
+        Tajribali turk oshpazlari tomonidan maxsus ziravorlar, sara go‘shtlar va an’anaviy retseptlar asosida tayyorlangan 35 xil betakror taomlardan bahramand bo‘ling.
+      </p>
+      <div class="hero-btns reveal">
+        <a href="#menu" class="btn-primary">
+          <i class="fa-solid fa-fire-flame-curved"></i> Buyurtma berish
+        </a>
+        <a href="#promotions" class="btn-outline">
+          <i class="fa-solid fa-tags"></i> Maxsus Aksiyalar
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat-item">
+          <span class="stat-num">35+</span>
+          <span class="stat-label">Original Turk Taomlari</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">4.9 ★</span>
+          <span class="stat-label">Mijozlar Bahosi</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">35 daq</span>
+          <span class="stat-label">Issiq Yetkazib Berish</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section (35 Turkish Dishes) -->
+  <section id="menu" class="menu-section section-padding">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">✦ LAZZATLAR XAZINASI ✦</span>
+        <h2 class="section-title">35 Xil Original Turk Taomlari</h2>
+        <div class="gold-divider"><span><i class="fa-solid fa-star-and-crescent"></i></span></div>
+        <p class="section-desc">
+          Har bir taom yangi mahsulotlardan, buyurtmangiz tushishi bilan cho‘g‘da va tandirda tayyorlanadi.
+        </p>
+      </div>
+
+      <!-- Search, Category Filter & Price Sort Controls -->
+      <div class="menu-controls reveal">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Taom nomini qidiring (masalan: Adana, Kunefe, Baklava)..." />
+          <button id="clearSearchBtn" class="clear-search" title="Tozalash"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="sort-box">
+          <label for="sortSelect"><i class="fa-solid fa-arrow-up-wide-short"></i> Saralash:</label>
+          <select id="sortSelect">
+            <option value="default">Standart tartib</option>
+            <option value="price-asc">Narx: Arzondan qimmatga</option>
+            <option value="price-desc">Narx: Qimmatdan arzonga</option>
+            <option value="rating-desc">Reyting: Eng yuqori</option>
+            <option value="name-asc">Nomi: A - Z</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="category-tabs reveal" id="categoryTabs">
+        <button class="cat-btn active" data-category="all">Barchasi (35)</button>
+        <button class="cat-btn" data-category="kebab">Kabob va Go‘shtli</button>
+        <button class="cat-btn" data-category="bakery">Pide, Lahmacun va Xamirli</button>
+        <button class="cat-btn" data-category="soup_main">Sho‘rva va Issiq Taomlar</button>
+        <button class="cat-btn" data-category="breakfast_snack">Nonushta va Gazaklar</button>
+        <button class="cat-btn" data-category="dessert">Turk Shirinliklari</button>
+        <button class="cat-btn" data-category="favorites">❤️ Sevimlilar</button>
+      </div>
+
+      <div class="results-info">
+        <span id="resultsCount">Jami 35 ta taom ko‘rsatilmoqda</span>
+      </div>
+
+      <!-- 35 Dishes Grid -->
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="about-section section-padding">
+    <div class="container about-grid">
+      <div class="about-images reveal">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Turk kaboblari tayyorlanishi" loading="lazy" />
+        </div>
+        <div class="about-img-accent">
+          <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=600&q=85" alt="Turk choyi va shirinliklar" loading="lazy" />
+        </div>
+        <div class="experience-badge">
+          <span class="exp-years">18+</span>
+          <span class="exp-text">Yillik Turk Oshpazlik Tajribasi</span>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <span class="section-subtitle">✦ BIZ HAQIMIZDA ✦</span>
+        <h2 class="section-title left">Usmonli Saroy Oshxonasining Zamonaviy Talqini</h2>
+        <p class="about-text">
+          <strong>TURKISH FOOD</strong> restorani — bu Istanbul, Gaziantep va Adananing eng mashhur oshpazlik an’analarini o‘zida jamlagan premium maskan. Bizning bosh oshpazlarimiz Turkiyadan keltirilgan tabiiy ziravorlar, Antep pistasi va eng sara halol go‘shtlardan foydalanadilar.
+        </p>
+        <p class="about-text">
+          Har bir kabob tabiiy pista daraxti ko‘mirida pishiriladi, pide va lahmacunlar esa haqiqiy tosh pechda qarsildoq qilib yopiladi.
+        </p>
+
+        <div class="about-features">
+          <div class="feature-card">
+            <i class="fa-solid fa-award"></i>
+            <div>
+              <h4>100% Halol va Sarxil</h4>
+              <p>Kundalik yangi mahsulotlar va sertifikatlangan sifat nazorati.</p>
+            </div>
+          </div>
+          <div class="feature-card">
+            <i class="fa-solid fa-fire"></i>
+            <div>
+              <h4>Haqiqiy Ko‘mir Cho‘g‘i</h4>
+              <p>An’anaviy mangal va tosh tandirda tayyorlanadigan noyob ta’m.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#menu" class="btn-primary">Menyuni ko‘rish <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotions Section -->
+  <section id="promotions" class="promo-section section-padding">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">✦ MAXSUS TAKLIFLAR ✦</span>
+        <h2 class="section-title">Qaynoq Aksiyalar va Chegirmalar</h2>
+        <div class="gold-divider"><span><i class="fa-solid fa-gift"></i></span></div>
+      </div>
+
+      <div class="promo-grid">
+        <div class="promo-card reveal">
+          <div class="promo-tag">-25% CHEGIRMA</div>
+          <div class="promo-icon"><i class="fa-solid fa-drumstick-bite"></i></div>
+          <h3>Oilaviy Kabob Seti</h3>
+          <p>Adana Kebab + Iskender Kebab + 2 ta Lahmacun + Turk choyi sovg‘a sifatida!</p>
+          <div class="promo-footer">
+            <span class="promo-code">KOD: <strong>ISTANBUL25</strong></span>
+            <button class="btn-promo" data-promo-dish="Adana Kebab">Buyurtmaga qo‘shish</button>
+          </div>
+        </div>
+
+        <div class="promo-card featured-promo reveal">
+          <div class="promo-tag">BEPUL SHIRINLIK</div>
+          <div class="promo-icon"><i class="fa-solid fa-crown"></i></div>
+          <h3>Shohona Tushlik</h3>
+          <p>200 000 so‘mdan yuqori har qanday buyurtmaga issiq <strong>Kunefe</strong> yoki <strong>Baklava</strong> mutlaqo bepul!</p>
+          <div class="promo-footer">
+            <span class="promo-code">KOD: <strong>KUNEFEFREE</strong></span>
+            <button class="btn-promo" data-promo-dish="Kunefe">Kunefe qo‘shish</button>
+          </div>
+        </div>
+
+        <div class="promo-card reveal">
+          <div class="promo-tag">-20% ERTALABKI</div>
+          <div class="promo-icon"><i class="fa-solid fa-mug-hot"></i></div>
+          <h3>Serpme Turk Nonushtasi</h3>
+          <p>Soat 08:00 dan 12:00 gacha barcha Turk nonushtasi va Menemen taomlariga 20% chegirma.</p>
+          <div class="promo-footer">
+            <span class="promo-code">KOD: <strong>SABAH20</strong></span>
+            <button class="btn-promo" data-promo-dish="Turkish Breakfast">Nonushta qo‘shish</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section id="contact" class="contact-section section-padding">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">✦ BIZ BILAN BOG‘LANING ✦</span>
+        <h2 class="section-title">Aloqa va Joylashuv</h2>
+        <div class="gold-divider"><span><i class="fa-solid fa-location-dot"></i></span></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <div>
+              <h4>Manzilimiz</h4>
+              <p>Toshkent shahri, Amir Temur shoh ko‘chasi, 45-uy (Istanbul Plaza ro‘parasi)</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+            <div>
+              <h4>Telefon raqamlarimiz</h4>
+              <p>+998 (71) 200-55-77<br />+998 (90) 999-88-77</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h4>Ish vaqti</h4>
+              <p>Har kuni: 08:00 dan 01:00 gacha (Dam olish kunlarisiz)</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h4>Elektron pochta</h4>
+              <p>info@turkishfood.uz</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-box reveal">
+          <h3>Stol band qilish yoki xabar yuborish</h3>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Ismingiz</label>
+                <input type="text" id="contactName" required placeholder="Ismingizni kiriting" />
+              </div>
+              <div class="form-group">
+                <label for="contactPhone">Telefon raqamingiz</label>
+                <input type="tel" id="contactPhone" required placeholder="+998 90 123 45 67" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Xabaringiz yoki stol band qilish vaqti</label>
+              <textarea id="contactMessage" rows="4" required placeholder="Masalan: Bugun soat 19:00 ga 4 kishilik stol band qilmoqchiman..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              <i class="fa-solid fa-paper-plane"></i> Xabarni yuborish
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-emblem"><i class="fa-solid fa-crescent-moon"></i></span>
+          <div class="logo-text">
+            <span class="brand-main">TURKISH FOOD</span>
+            <span class="brand-sub">ROYAL OTTOMAN CUISINE</span>
+          </div>
+        </a>
+        <p>
+          Haqiqiy turk mehmondo‘stligi, unutilmas ta’m va shohona muhit. Har bir luqmada Istanbul nafasi!
+        </p>
+        <div class="social-links">
+          <a href="#contact" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#contact" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#contact" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#contact" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Tezkor Havolalar</h4>
+        <ul>
+          <li><a href="#home">Bosh sahifa</a></li>
+          <li><a href="#menu">35 xil Taomlar</a></li>
+          <li><a href="#about">Biz haqimizda</a></li>
+          <li><a href="#promotions">Aksiyalar</a></li>
+          <li><a href="#contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Mashhur Taomlar</h4>
+        <ul>
+          <li><a href="#menu">Adana & Urfa Kebab</a></li>
+          <li><a href="#menu">Iskender Kebab</a></li>
+          <li><a href="#menu">Lahmacun & Pide</a></li>
+          <li><a href="#menu">Kunefe & Baklava</a></li>
+          <li><a href="#menu">Turkish Breakfast</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Yangiliklarga obuna bo‘ling</h4>
+        <p>Yangi taomlar va maxsus chegirmalardan birinchi bo‘lib xabardor bo‘ling.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsletterEmail" placeholder="Email manzilingiz" required />
+          <button type="submit" aria-label="Obuna bo‘lish"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 TURKISH FOOD Restorani. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>🛒 Savatchangiz</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="cart-items" id="cartItemsContainer">
+      <!-- Cart items rendered dynamically -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="promo-input-wrap">
+        <input type="text" id="promoCodeInput" placeholder="Promo-kod (masalan: ISTANBUL25)" />
+        <button id="applyPromoBtn" type="button">Qo‘llash</button>
+      </div>
+      <div id="promoStatusMsg" class="promo-status"></div>
+
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Mahsulotlar soni:</span>
+          <span id="cartTotalItems">0 dona</span>
+        </div>
+        <div class="summary-row" id="discountRow" style="display: none;">
+          <span>Chegirma:</span>
+          <span id="cartDiscountAmount" class="text-gold">-0 so‘m</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Umumiy narx:</span>
+          <span id="cartTotalPrice">0 so‘m</span>
+        </div>
+      </div>
+
+      <button class="btn-primary full-width" id="checkoutBtn">
+        <i class="fa-solid fa-bag-shopping"></i> Buyurtmani rasmiylashtirish
+      </button>
+      <button class="btn-clear-cart" id="clearCartBtn">Savatchani tozalash</button>
+    </div>
+  </aside>
+
+  <!-- Registration Modal -->
+  <div class="modal-backdrop" id="registerModal">
+    <div class="modal-card">
+      <button class="close-btn modal-close" id="closeRegisterBtn" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-header">
+        <span class="modal-emblem"><i class="fa-solid fa-crescent-moon"></i></span>
+        <h2>Ro‘yxatdan o‘tish</h2>
+        <p>TURKISH FOOD klubiga qo‘shiling va maxsus bonuslarga ega bo‘ling</p>
+      </div>
+
+      <form id="registerForm" novalidate>
+        <div class="form-group">
+          <label for="regFullName">Ism va familiya *</label>
+          <input type="text" id="regFullName" placeholder="Masalan: Sardor Karimov" required />
+          <small class="error-msg" id="errFullName"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="regPhone">Telefon raqami *</label>
+          <input type="tel" id="regPhone" placeholder="+998 90 123 45 67" required />
+          <small class="error-msg" id="errPhone"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Email *</label>
+          <input type="email" id="regEmail" placeholder="example@mail.uz" required />
+          <small class="error-msg" id="errEmail"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">Parol *</label>
+          <div class="password-wrap">
+            <input type="password" id="regPassword" placeholder="Kamida 6 ta belgi" required />
+            <button type="button" id="togglePasswordBtn" class="toggle-pass" aria-label="Parolni ko‘rsatish">
+              <i class="fa-regular fa-eye"></i>
+            </button>
+          </div>
+          <small class="error-msg" id="errPassword"></small>
+        </div>
+
+        <button type="submit" class="btn-primary full-width">
+          <i class="fa-solid fa-user-check"></i> Ro‘yxatdan o‘tish
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Checkout Confirmation Modal -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal-card">
+      <button class="close-btn modal-close" id="closeCheckoutBtn" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-header">
+        <span class="modal-emblem"><i class="fa-solid fa-motorcycle"></i></span>
+        <h2>Buyurtmani rasmiylashtirish</h2>
+        <p>Yetkazib berish ma’lumotlarini tasdiqlang</p>
+      </div>
+      <form id="checkoutForm">
+        <div class="form-group">
+          <label for="orderName">Qabul qiluvchi ismi *</label>
+          <input type="text" id="orderName" required placeholder="Ismingiz" />
+        </div>
+        <div class="form-group">
+          <label for="orderPhone">Aloqa telefoni *</label>
+          <input type="tel" id="orderPhone" required placeholder="+998 90 123 45 67" />
+        </div>
+        <div class="form-group">
+          <label for="orderAddress">Yetkazib berish manzili *</label>
+          <input type="text" id="orderAddress" required placeholder="Tuman, ko‘cha, uy va xonadon raqami" />
+        </div>
+        <div class="form-group">
+          <label for="orderPayment">To‘lov turi</label>
+          <select id="orderPayment">
+            <option value="Naqd pul">Naqd pul (kuryerga)</option>
+            <option value="Payme / Click">Payme / Click karta orqali</option>
+            <option value="Terminal">Kuryer terminali orqali</option>
+          </select>
+        </div>
+        <div class="checkout-total-banner">
+          <span>To‘lanadigan summa:</span>
+          <strong id="modalTotalPrice">0 so‘m</strong>
+        </div>
+        <button type="submit" class="btn-primary full-width">
+          <i class="fa-solid fa-check-double"></i> Buyurtmani tasdiqlash
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
